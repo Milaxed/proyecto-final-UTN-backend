@@ -89,4 +89,3 @@ Los errores inesperados
             
 */
 
-console.log(ENVIRONMENT.MONGO_DB_URL, "erorr")
