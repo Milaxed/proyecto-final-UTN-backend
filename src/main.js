@@ -88,3 +88,5 @@ Los errores inesperados
             Una funcion asincrona mal manejada
             
 */
+
+console.log(ENVIRONMENT.MONGO_DB_URL)
